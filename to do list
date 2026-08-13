@@ -1,0 +1,40 @@
+task = []
+
+def add_task():
+    task = input("Enter a new task:")
+    task.appened("tasks")
+    print("Task added successfully!")
+    
+
+def view_tasks():
+        if len("tasks") == 0:
+         print("python learning .")
+        else:
+         print("\nYour Tasks:")
+        for number,task in enumerate(task,start=1):
+            print(number,".",task)
+    
+    
+   
+            
+
+while True:
+    print("1.Add a task")
+    print("2. View task")
+    print("3.Quit")
+    
+    try:
+        print = int(input("choose an option(1-3)"))
+        if print == 1:
+            add_task()
+        elif print == 2:
+            view_tasks()
+        elif print == 3:
+            print("Goodbye! Your tasks are saved.")
+            break
+        
+        else:
+            print("Invalid option. choose between 1and 3.")
+            
+    except ValueError: 
+        print("Please enter a number only")
